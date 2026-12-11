@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#001A70">
+  <title>EDF Horizon · Réseau HTB Corse</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="entete">
+      <a class="brand" href="#/reseau" aria-label="EDF Horizon, réseau à l'instant">
+        <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="7" fill="#FE5815"/><g stroke="#FE5815" stroke-width="3.2" stroke-linecap="round"><line x1="31" y1="20" x2="37" y2="20"/><line x1="27.8" y1="27.8" x2="32" y2="32"/><line x1="20" y1="31" x2="20" y2="37"/><line x1="12.2" y1="27.8" x2="8" y2="32"/><line x1="9" y1="20" x2="3" y2="20"/><line x1="12.2" y1="12.2" x2="8" y2="8"/><line x1="20" y1="9" x2="20" y2="3"/><line x1="27.8" y1="12.2" x2="32" y2="8"/></g></svg>
+        <div><b>EDF Horizon</b><span>Réseau HTB Corse · visualisation dynamique et temporelle</span></div>
+      </a>
+      <nav id="nav" aria-label="Pages">
+        <a href="#/reseau" data-page="reseau">Carte du réseau</a>
+        <a href="#/comparer" data-page="comparer">Comparer deux états</a>
+        <a href="#/tableau" data-page="tableau">Statistiques</a>
+        <a href="#/programme" data-page="programme">Programme de travaux</a>
+        <a href="#/methode" data-page="methode">Méthode</a>
+      </nav>
+      <div class="entete-droite">
+        <span class="pastille-mode"><i></i><span id="mode-label">Chargement…</span></span>
+        <button class="rond" id="theme" type="button"></button>
+      </div>
+    </header>
+    <main class="main">
+      <h1 class="masque" id="crumb"></h1>
+      <div class="content content-large" id="page"></div>
+    </main>
+    <footer class="pied">
+      <span>Données : défi EDF (contraintes fictives) · noms des postes : open data EDF Corse · météo 2025 Open-Meteo (CC BY 4.0) · communes et EPCI geo.api.gouv.fr (Licence Ouverte 2.0) · routes © OpenStreetMap</span>
+      <span id="badge">Prototype pédagogique</span>
+    </footer>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="js/time.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/demo-meteo.js"></script>
+  <script src="js/corse-contour.js"></script>
+  <script src="js/corse-communes.js"></script>
+  <script src="js/corse-routes.js"></script>
+  <script src="js/noms-postes.js"></script>
+  <script src="js/demo-engine.js"></script>
+  <script src="js/projet.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/planche.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/substation.js"></script>
+  <script src="js/exports.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/reseau.js"></script>
+  <script src="js/pages/comparer.js"></script>
+  <script src="js/pages/programme.js"></script>
+  <script src="js/pages/tableau.js"></script>
+  <script src="js/pages/methode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
